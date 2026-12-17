@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="style..css">
+</head>
+
+<body>
+    <div class="appHead">
+        <h2>Todo List App</h2>
+        <form id="inputContainer">
+            <input type="text" id="itemInput" placeholder="Enter a task...">
+            <button id="addBtn">ADD</button>
+        </form>
+    </div>
+
+    <main>
+
+        <!-- ITEMS CONTAINER -->
+        <div class="items-container">
+
+            <div class="items-head">
+                <h3>Items</h3>
+            </div>
+
+            <div class="allItemContainer" id="allItemContainer">
+            </div>
+        </div>
+
+        <!-- COMPLETED ITEMS -->
+
+        <div class="items-container" id="completedContainerParent">
+
+            <div class="items-head">
+                <h3>Completed</h3>
+            </div>
+
+            <div id="completedContainer">
+            </div>
+
+        </div>
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: poppins;
+    box-sizing: border-box;
+}
+
+:root{
+    --primary: #00f320;
+    
+    --border: #00a81698;
+    --background: #000c02;
+
+    --text-primary: #ffffff;
+    --text-secondary: #ffffffa9;
+    --danger: #ff0000;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background: var(--background);
+    padding: 20px;
+    color: var(--text-primary);
+}
+
+.appHead{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    h2 {
+        color: var(--text-primary);
+        font-size: 3vw;
+    }
+}
+
+#inputContainer{
+    width: 70vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+    input{
+        width: 400px;
+        height: 40px;
+        border: none;
+        border-radius: 20px;
+        padding: 0 20px;
+        outline: none;
+        font-size: 14px;
+        transition: .3s ease;
+        background: var(--text-primary);
+    }
+
+    input:focus{
+        background: transparent;
+        color: var(--text-primary);
+        border-radius: 0%;
+        border-bottom: 1px solid var(--primary);
+    }
+
+    button{
+        width: 100px;
+        height: 35px;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+        background: var(--primary);
+        font-size: 20px;
+        font-weight: bold;
+        color: var(--background);
+        transition: .3s ease;
+    }
+
+    button:active{
+        transform: scale(0.95);
+    }
+}
+
+main{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+    min-height: 400px;
+}
+
+.items-container{
+    height: 300px;
+    width: 600px;
+    padding: 10px;
+    /* border: 1px solid var(--border); */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    overflow: scroll;
+}
+
+.items-container::-webkit-scrollbar{
+    display: none;
+}
+
+.items-head{
+    h3{
+        color: var(--primary);
+    }
+}
+
+.items-content{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+}
+
+.itemContent{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+    input{
+        width: 20px;
+        height: 20px;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        accent-color: var(--primary);
+        border-radius: 10px;
+    }
+}
+
+.completeText{
+    color: var(--text-secondary);
+    text-decoration: line-through;
+    opacity: 0.6;
+    transition: .5s ease;
+}
+
+.action-container{
+    width: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 7px;
+    border-radius: 5px;
+    transform: .5 ease;
+
+    img {
+        opacity: 0.5;
+        cursor: pointer;
+        transition: .8s ease;
+    }
+
+    img:hover{
+        opacity: 1;
+    }
+}
+
+/* .action-container:hover{
+    box-shadow: 0 0 2px var(--primary);
+} */
+
+.completeBtn{
+    background-color: var(--border);
+    border: none;
+    height: 30px;
+    padding: 0 10px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 550;
+    
+}
+
+@media (max-width: 980px) {
+    main{
+        flex-direction: column;
+    }
+
+    .items-container{
+        height: 300px;
+        width: 100%;
+        padding: 10px;
+        /* border: 1px solid var(--border); */
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #inputContainer{
+        width: 70vw;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+
+        input{
+            width: 400px;
+            height: 40px;
+            border: none;
+            border-radius: 20px;
+            padding: 0 20px;
+            outline: none;
+            font-size: 14px;
+            transition: .3s ease;
+            background: var(--text-primary);
+        }
+
+            input:focus{
+                background: transparent;
+                color: var(--text-primary);
+                border-radius: 0%;
+                border-bottom: 1px solid var(--primary);
+            }
+
+            button{
+                /* width: 100px;
+                height: 35px;
+                border: none;
+                border-radius: 20px;
+                cursor: pointer;
+                background: var(--primary);
+                font-size: 20px;
+                font-weight: bold;
+                color: var(--background);
+                transition: .3s ease;
+            } */
+            transform: scale(0.9);
+            font-size: 12px;
+        }
+    }
+}
